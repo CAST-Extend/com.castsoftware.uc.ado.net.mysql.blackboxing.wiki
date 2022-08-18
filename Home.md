@@ -39,7 +39,14 @@ and with the using clause in .cs code file :
    
 How can one notice such a configuration is required ?   
 When a MySQL provider persistence method is listed in the SecurityAnalysis log in the paragraph `'Method without neither implementation nor definition for the current flaw search:'`:     
-<sample from NOMxx app log to insert>
+ [MySql.Data]MySql.Data.MySqlClient.MySqlCommand.+ctor([mscorlib]System.String,[MySql.Data]MySql.Data.MySqlClient.MySqlConnection)   
+ [MySql.Data]MySql.Data.MySqlClient.MySqlCommand.ExecuteNonQuery()   
+ [MySql.Data]MySql.Data.MySqlClient.MySqlCommand.ExecuteReader()   
+ [MySql.Data]MySql.Data.MySqlClient.MySqlCommand.ExecuteReader([System.Data]System.Data.CommandBehavior)   
+ [MySql.Data]MySql.Data.MySqlClient.MySqlCommand.ExecuteScalar()   
+ [MySql.Data]MySql.Data.MySqlClient.MySqlCommand.get_Connection()   
+ [MySql.Data]MySql.Data.MySqlClient.MySqlCommand.get_Parameters()   
+ [MySql.Data]MySql.Data.MySqlClient.MySqlCommand.set_CommandText([mscorlib]System.String)   
 (and more...) 
 
 
