@@ -59,9 +59,9 @@ These persistence / data access methods need a definition for the security analy
 
 | Library name             | namespace or class               | promoted in Security Analyzer since V. |promoted in .Net Analyzer since V. |
 | -------------------------|:-------------------------------- |:------------------------ |:--------------------------------- |
-| dotConnect for MySQL     | Devart.Data.MySql.MySqlDataAdapter, MySqlCommand, MySqlHelper, MySqlParameterCollection | 1.0.3-funcrel | dotnet.ado |
-| MySQL Connector/Net      | MySql.Data.MySqlClient.MySqlCommand, MySqlHelper, MySqlParameterCollection | 1.0.3-funcrel | dotnet.ado |
-| MySqlConnector           | MySqlConnector.MySqlCommand, MySqlDataAdapter, MySqlParameterCollection | 1.0.3-funcrel | dotnet.ado |
+| dotConnect for MySQL     | Devart.Data.MySql.MySqlDataAdapter, MySqlCommand, MySqlHelper, MySqlParameterCollection | 1.0.3-funcrel | dotnet.ado 1.0.0-beta2|
+| MySQL Connector/Net      | MySql.Data.MySqlClient.MySqlCommand, MySqlHelper, MySqlParameterCollection | 1.0.3-funcrel | dotnet.ado 1.0.0-beta2|
+| MySqlConnector           | MySqlConnector.MySqlCommand, MySqlDataAdapter, MySqlParameterCollection | 1.0.3-funcrel | dotnet.ado 1.0.0-beta2|
 
 **Upside** (not yet supported) :  
 | Library name             | namespace or class               | support                           |
